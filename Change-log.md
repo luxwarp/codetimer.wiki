@@ -1,3 +1,10 @@
+## Version 0.0.4
+**Changes:**
+* All code is now styled as standardJS.
+* Updated links in files to my new website https://luxwarp.info.
+* Change of license to ISC instead of MIT.
+* Fix of some typos and comments.
+
 ## v0.0.3
  **Version**
 * Updated to version 0.0.3
